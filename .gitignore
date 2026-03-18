@@ -36,9 +36,25 @@ env/
 
 # Project specific
 *.log
-.env
-.env.local
+# Environment & Lock files
+.env*
 *.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.vercel
 
 # Spec Kit-specific files
 .genreleases/
